@@ -1,10 +1,13 @@
-Welcome to the wcag-audit wiki!
+# **Handmatige tests:**
 
-# **1. Lighthouse Accessibility test:**
-_**Hieruit is 100 uitgekomen, dit komt doordat ik nog niet zoveel op mijn pagina heb staan: **_
+**keyboard:**
+**screen reader:**
 
-<img width="1432" height="654" alt="image" src="https://github.com/user-attachments/assets/58158f58-79f9-4a9b-bac8-64fe0e3de8a6" />
+**Interactive elements en headings and landmarks:**
 
+**1. Interactive elements (interactieve elementen), knoppen, links, menu's en zoekvelden:**
+**2. Headings (koppen), h1, h2 en h3:**
+**3. Landmarks (paginaonderdelen):**
 
 
 
