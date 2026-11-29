@@ -8,7 +8,7 @@ Dit komt waarschijnlijk doordat ik nog niet veel op de pagina heb staan.
 **Onderdelen:**
 
 * **Interactive controls are keyboard focusable:** 
-* **Knoppen en links moeten bereikbaar zijn met het toetsenbord, bijvoorbeeld met de Tab-toets.
+Knoppen en links moeten bereikbaar zijn met het toetsenbord, bijvoorbeeld met de Tab-toets.
 * **Interactive elements indicate their purpose and state:**
 Het moet duidelijk zijn wat een interactief element doet en wat de huidige status ervan is.
 * **The page has a logical tab order:**
