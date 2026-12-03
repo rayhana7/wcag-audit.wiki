@@ -5,7 +5,7 @@ Bij dit gedeelte is de contrastverhouding 6:1. De kleurencombinatie voldoet aan 
 
 # **Contrast op banner-afbeelding met tekst(donkerblauw):**
 <img width="948" height="1294" alt="image" src="https://github.com/user-attachments/assets/afb7647f-4288-47e0-80c0-8287d459743e" />
-Bij deze kleurencombinatie is de contrastverhouding 9,8:1. De witte tekst op de blauwe achtergrond voldoet aan zowel WCAG AA als WCAG AAA, voor normale én grote tekst. Dit betekent dat de tekst goed leesbaar is en een sterk kleurcontrast heeft.
+Bij deze kleurencombinatie is de contrastverhouding 9,1:1. De witte tekst op de blauwe achtergrond voldoet aan zowel WCAG AA als WCAG AAA, voor normale én grote tekst. Dit betekent dat de tekst goed leesbaar is en een sterk kleurcontrast heeft.
 
 
 # **Contrast tekst en kleur**
